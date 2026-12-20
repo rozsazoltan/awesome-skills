@@ -91,6 +91,7 @@ Open-source tools for running, training, and experimenting with models locally.
   * Ready-to-use executables and release builds: [Thireus/ik_llama.cpp](https://github.com/Thireus/ik_llama.cpp)
 * <img src="./assets/star-full.svg" width="12" height="12" alt="Favorite"> [Unsloth](https://github.com/unslothai/unsloth) — Open-source tooling for running, fine-tuning, and training local models.
 * [TextGen](https://github.com/oobabooga/textgen) — Open-source desktop app and web UI for local LLMs with text, vision, tool calling, extensions, and compatible APIs.
+* [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Plugins & Bundled Ecosystems
 
